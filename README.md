@@ -1,51 +1,101 @@
-# Perfumize - Luxury Fragrance E-Commerce
+# 🌿 Perfumize — Luxury Fragrance E-Commerce
 
-A luxurious, elegant e-commerce web application for a boutique fragrance house. This project is built using HTML, CSS (Tailwind), JS, and PHP/MySQL for backend functionality.
+[![Status](https://img.shields.io/badge/status-active-success.svg)]()
+[![Platform](https://img.shields.io/badge/platform-web-blue.svg)]()
+[![License](https://img.shields.io/badge/license-MIT-green.svg)]()
 
-## 📸 Screenshots
+> A sophisticated e-commerce experience designed for high-end fragrance houses. Perfumize blends a minimalist "Quiet Luxury" aesthetic with robust backend functionality.
 
-*(Make sure to save your uploaded screenshots into the `Photos` folder in your project directory and rename them appropriately, or change the paths below!)*
+---
 
-### Landing Page
+## ✨ Project Overview
+
+Perfumize is more than just an online store; it's a digital boutique. This university final project demonstrates a complete full-stack workflow, featuring a responsive frontend, dynamic product management, and a secure user experience.
+
+### Key Features
+- **Sophisticated Design:** Minimalist, ethereal UI built for a premium brand feel.
+- **Dynamic Catalog:** Browse collections with seamless filtering and layout.
+- **Cart System:** Interactive shopping bag for a smooth checkout flow.
+- **Database Integration:** Full MySQL backend for persistent product and user data.
+- **User Reviews:** Integrated feedback system for customer engagement.
+
+---
+
+## 📸 Visual Showcase
+
+### 🎭 Landing Page
+The first impression matters. Our landing page sets the tone with high-quality imagery and smooth transitions.
 ![Landing Page](Photos/landing_page.png)
 
-### Collections Page
+### 🏺 Curated Collections
+Explore our range of unique scents, organized for effortless discovery.
 ![Collections](Photos/collections.png)
 
-### Shopping Bag
+### 🛍️ Seamless Shopping
+A clean, intuitive shopping bag interface to manage your selections.
 ![Shopping Bag](Photos/shopping_bag.png)
 
-### Customer Reviews
+### 💬 Customer Voice
+A dedicated section for authentic user reviews and ratings.
 ![Reviews](Photos/reviews.png)
 
-## 🛠️ Technologies Used
-- **Frontend:** HTML5, Tailwind CSS, JavaScript
-- **Backend:** PHP
-- **Database:** MySQL (phpMyAdmin/XAMPP)
-- **Design Language:** Ethereal, minimalist, "Quiet Luxury" aesthetic.
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+| :--- | :--- |
+| **Frontend** | HTML5, Vanilla JavaScript, CSS3 |
+| **Backend** | PHP 8.x |
+| **Database** | MySQL |
+| **Tools** | XAMPP, phpMyAdmin |
+
+---
 
 ## 🚀 Getting Started
 
-To run this project locally, you will need to use a local server environment like **XAMPP**, **WAMP**, or **MAMP**.
+To experience the luxury of Perfumize on your local machine, follow these steps:
 
-1. **Install XAMPP:** If you haven't already, download and install [XAMPP](https://www.apachefriends.org/index.html).
-2. **Move the Project:** Place this entire repository folder (`webFinalXampp`) into your XAMPP `htdocs` directory:
-   - Windows: `C:\xampp\htdocs\`
-   - Mac: `/Applications/XAMPP/htdocs/`
-3. **Start Apache & MySQL:** Open the XAMPP Control Panel and start the **Apache** and **MySQL** modules.
-4. **Setup Database:**
-   - Go to your browser and open `http://localhost/phpmyadmin/`
-   - Create a new database named `perfumize`.
-   - Import the `perfumize.sql` file provided in this repository to set up the necessary tables (`users`, `products`, `cart`).
-5. **View the Website:**
-   - Open your browser and navigate to: `http://localhost/webFinalXampp/landing.html` (or wherever your index file is).
+### 1. Prerequisites
+Ensure you have [XAMPP](https://www.apachefriends.org/index.html) (or a similar stack) installed.
 
-## 🗂️ Folder Structure
-- `/Php/`: Contains backend logic for database connection, user authentication, and cart management.
-- `/Photos/`: Contains product imagery and website assets.
-- `/Style/`: Contains custom CSS stylesheets.
-- `/JS/`: Contains frontend interactivity scripts.
+### 2. Installation
+1. Clone this repository or download the source code.
+2. Move the `webFinalXampp` folder to your server's root directory:
+   - **Windows:** `C:\xampp\htdocs\`
+   - **Mac:** `/Applications/XAMPP/htdocs/`
+
+### 3. Database Setup
+1. Start **Apache** and **MySQL** from your XAMPP Control Panel.
+2. Open [localhost/phpmyadmin](http://localhost/phpmyadmin).
+3. Create a new database named `perfumize`.
+4. Select the `perfumize` database and click **Import**.
+5. Upload the `perfumize.sql` file from the project root.
+
+### 4. Launch
+Open your browser and navigate to:
+`http://localhost/webFinalXampp/landing.html`
+
+---
+
+## 🗂️ Project Structure
+
+```text
+/
+├── JS/             # Logic for interactivity & UI effects
+├── Photos/         # High-resolution assets & product shots
+├── Php/            # Backend processing & DB connections
+├── Style/          # Design system & component styling
+├── perfumize.sql   # Database schema & seed data
+└── *.html          # Core page templates
+```
+
+---
 
 ## 👤 Author
-- Created as a University Web Development Final Project.
-# perfumize
+**University Web Development Final Project**
+Developed with a focus on modern UI/UX principles and efficient backend architecture.
+
+---
+
+*© 2026 Perfumize. Designed for elegance.*
