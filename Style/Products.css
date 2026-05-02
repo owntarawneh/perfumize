@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
+
+body {
+  background: linear-gradient(160deg, #0d0b1e 0%, #1a0a2e 50%, #0d0b1e 100%) !important;
+  min-height: 100vh;
+}
+
+/* ── Page title ── */
+.Title {
+  text-align: center;
+  padding: 48px 0 8px;
+  background: transparent;
+  margin: 0;
+}
+
+.Title h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #C9A84C;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  display: inline-block;
+  margin: 0;
+}
+
+.Title h3::after {
+  content: '';
+  display: block;
+  width: 56px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #C9A84C, transparent);
+  margin: 10px auto 0;
+}
+
+/* ── Products grid ── */
+.all {
+  background: transparent;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 28px;
+  padding: 36px 24px 72px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* ── Product card ── */
+.product-card {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(201, 168, 76, 0.14);
+  width: 290px;
+  border-radius: 22px;
+  overflow: hidden;
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+  box-shadow: 0 8px 36px rgba(0, 0, 0, 0.35);
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 24px 64px rgba(201, 168, 76, 0.14), 0 8px 32px rgba(0, 0, 0, 0.4);
+  border-color: rgba(201, 168, 76, 0.38);
+}
+
+.product-card-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 210px;
+  padding: 24px 20px 16px;
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.product-card-image img {
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 20px rgba(0, 0, 0, 0.45));
+  transition: transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  margin: 0;
+}
+
+.product-card:hover .product-card-image img {
+  transform: scale(1.09);
+}
+
+.product-card-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  text-align: center;
+  padding: 14px 18px 4px;
+  letter-spacing: 0.5px;
+  line-height: 1.4;
+  width: 100%;
+  margin: 0;
+}
+
+.product-card-price {
+  font-size: 19px;
+  font-weight: 700;
+  color: #C9A84C;
+  text-align: center;
+  padding: 4px 18px 16px;
+  letter-spacing: 1px;
+  width: 100%;
+  margin: 0;
+}
+
+.product-card form {
+  padding: 0 18px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.product-card .form-control {
+  background: rgba(255, 255, 255, 0.07) !important;
+  border: 1px solid rgba(201, 168, 76, 0.22) !important;
+  color: #fff !important;
+  border-radius: 11px !important;
+  padding: 9px 14px !important;
+  font-size: 14px !important;
+  text-align: center;
+  outline: none !important;
+  font-family: 'Poppins', sans-serif;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card .form-control:focus {
+  border-color: rgba(201, 168, 76, 0.55) !important;
+  box-shadow: 0 0 0 3px rgba(201, 168, 76, 0.08) !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+.product-card .form-control::placeholder {
+  color: rgba(255, 255, 255, 0.28);
+}
+
+/* hide number spinners */
+.product-card .form-control::-webkit-inner-spin-button,
+.product-card .form-control::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.product-card .form-control[type="number"] {
+  -moz-appearance: textfield;
+}
+
+.product-card-options {
+  background: linear-gradient(135deg, #C9A84C 0%, #b8933e 100%) !important;
+  color: #0d0b1e !important;
+  border: none !important;
+  padding: 11px 16px !important;
+  border-radius: 11px !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1.5px !important;
+  text-transform: uppercase !important;
+  cursor: pointer !important;
+  width: 100% !important;
+  transition: all 0.3s ease !important;
+  font-family: 'Poppins', sans-serif !important;
+}
+
+.product-card-options:hover {
+  background: linear-gradient(135deg, #b8933e 0%, #9a7428 100%) !important;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(201, 168, 76, 0.28) !important;
+}
+
+@media only screen and (max-width: 768px) {
+  .product-card {
+    width: 260px;
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .all {
+    padding: 24px 12px 48px;
+    gap: 18px;
+  }
+
+  .product-card {
+    width: 100%;
+    max-width: 340px;
+  }
+
+  .Title h3 {
+    font-size: 1.8rem;
+  }
+}

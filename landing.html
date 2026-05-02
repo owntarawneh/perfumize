@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfumize — Luxury Fragrances</title>
+  <meta name="description" content="Discover rare, handcrafted fragrances that define your elegance. Perfumize — where every scent tells a story.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="Style/landing.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════════ -->
+<nav class="lp-nav" id="lpNav">
+  <a href="#" class="nav-brand">PERFUM<span>IZE</span></a>
+
+  <ul class="nav-links">
+    <li><a href="#collections">Collections</a></li>
+    <li><a href="#about">Our Story</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="Php/products.php">Shop</a></li>
+  </ul>
+
+  <div class="nav-actions">
+    <a href="Php/login.php" class="btn-outline" style="padding:9px 22px;font-size:.75rem;">Login</a>
+    <a href="Php/Signup.php" class="btn-gold" style="padding:9px 22px;font-size:.75rem;">Sign Up</a>
+  </div>
+
+  <button class="nav-hamburger" id="navHam" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+
+<!-- ══════════════════════════════════════════
+     HERO
+══════════════════════════════════════════ -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="hero-bg-gradient"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+  </div>
+
+  <div class="hero-inner">
+
+    <!-- Left: copy -->
+    <div class="hero-content">
+      <div class="hero-eyebrow">Luxury Fragrance House</div>
+
+      <h1 class="hero-title">
+        Wear Your<br>
+        <em>Signature</em><br>
+        Scent
+      </h1>
+
+      <p class="hero-desc">
+        Every bottle holds a story — of rare ingredients, master perfumers,
+        and the quiet confidence of someone who knows exactly who they are.
+        Discover your scent.
+      </p>
+
+      <div class="hero-ctas">
+        <a href="Php/products.php" class="btn-gold">
+          <i class="fas fa-shopping-bag"></i> Shop Collection
+        </a>
+        <a href="#collections" class="btn-outline">
+          Explore More <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num">200+</div>
+          <div class="hero-stat-label">Fragrances</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">50K+</div>
+          <div class="hero-stat-label">Happy Clients</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">12+</div>
+          <div class="hero-stat-label">Years of Craft</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: visual -->
+    <div class="hero-visual">
+      <div class="hero-bottle-wrap">
+        <div class="hero-ring hero-ring-1"></div>
+        <div class="hero-ring hero-ring-2"></div>
+
+        <!-- Swap the placeholder below with an <img> when you have the photo -->
+        <div class="hero-bottle-placeholder">
+          <i class="fas fa-spray-can-sparkles"></i>
+          <span>Signature Bottle</span>
+        </div>
+
+        <!-- Badge chips -->
+        <div class="hero-badge hero-badge-1">
+          <div class="badge-val">★ 4.9</div>
+          <div class="badge-lbl">Rated by Clients</div>
+        </div>
+        <div class="hero-badge hero-badge-2">
+          <div class="badge-val">100% Authentic</div>
+          <div class="badge-lbl">Certified Luxury</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     MARQUEE STRIP
+══════════════════════════════════════════ -->
+<div class="marquee-strip">
+  <div class="marquee-track">
+    <span class="marquee-item"><i class="fas fa-star"></i> Free Shipping Over $80</span>
+    <span class="marquee-item"><i class="fas fa-star"></i> Authentic Luxury Brands</span>
+    <span class="marquee-item"><i class="fas fa-star"></i> 30-Day Easy Returns</span>
+    <span class="marquee-item"><i class="fas fa-star"></i> Gift Wrapping Available</span>
+    <span class="marquee-item"><i class="fas fa-star"></i> Exclusive Members Rewards</span>
+    <span class="marquee-item"><i class="fas fa-star"></i> Free Shipping Over $80</span>
+    <span class="marquee-item"><i class="fas fa-star"></i> Authentic Luxury Brands</span>
+    <span class="marquee-item"><i class="fas fa-star"></i> 30-Day Easy Returns</span>
+    <span class="marquee-item"><i class="fas fa-star"></i> Gift Wrapping Available</span>
+    <span class="marquee-item"><i class="fas fa-star"></i> Exclusive Members Rewards</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════
+     COLLECTIONS
+══════════════════════════════════════════ -->
+<section id="collections">
+  <div class="section-inner">
+
+    <div class="collections-header">
+      <div class="section-tag">Our Collections</div>
+      <h2 class="section-title">Crafted for Every Soul</h2>
+      <div class="divider center"></div>
+      <p class="section-sub">
+        From bold and commanding to soft and ethereal — find the scent that speaks before you do.
+      </p>
+    </div>
+
+    <div class="collections-grid">
+
+      <!-- Card 1 — Men -->
+      <div class="col-card">
+        <!-- Replace div below with: <img src="Photos/men.jpg" alt="Men's Collection" class="col-card-img"> -->
+        <div class="col-card-placeholder">
+          <i class="fas fa-male"></i>
+        </div>
+        <div class="col-card-overlay">
+          <div class="col-card-tag">For Him</div>
+          <h3 class="col-card-title">Men's Prestige</h3>
+          <p class="col-card-desc">Bold woods, dark musks, and smoky vetiver — crafted for the man who commands every room.</p>
+          <a href="Php/products.php" class="col-card-link">
+            Shop Now <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 2 — Women -->
+      <div class="col-card">
+        <div class="col-card-placeholder">
+          <i class="fas fa-female"></i>
+        </div>
+        <div class="col-card-overlay">
+          <div class="col-card-tag">For Her</div>
+          <h3 class="col-card-title">Women's Éclat</h3>
+          <p class="col-card-desc">Blooming florals, warm amber, and powdery elegance — a scent as timeless as she is.</p>
+          <a href="Php/products.php" class="col-card-link">
+            Shop Now <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 3 — Unisex -->
+      <div class="col-card">
+        <div class="col-card-placeholder">
+          <i class="fas fa-infinity"></i>
+        </div>
+        <div class="col-card-overlay">
+          <div class="col-card-tag">Unisex</div>
+          <h3 class="col-card-title">Unisex Avant-Garde</h3>
+          <p class="col-card-desc">Beyond boundaries — fresh ozonic notes, clean musks, and the unexpected. For those who defy labels.</p>
+          <a href="Php/products.php" class="col-card-link">
+            Shop Now <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     WHY US (FEATURES)
+══════════════════════════════════════════ -->
+<section class="features-bg">
+  <div class="section-inner">
+
+    <div style="text-align:center">
+      <div class="section-tag">Why Perfumize</div>
+      <h2 class="section-title">The Perfumize Difference</h2>
+      <div class="divider center"></div>
+    </div>
+
+    <div class="features-grid">
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-certificate"></i></div>
+        <h4 class="feature-title">100% Authentic</h4>
+        <p class="feature-desc">Every fragrance is sourced directly from the brand — no grey-market, no imitations. Guaranteed.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-truck-fast"></i></div>
+        <h4 class="feature-title">Swift Delivery</h4>
+        <p class="feature-desc">Orders ship within 24 hours. Free express delivery on all orders above $80 worldwide.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-rotate-left"></i></div>
+        <h4 class="feature-title">Easy Returns</h4>
+        <p class="feature-desc">Not the right fit? Return unopened items within 30 days — no questions, no hassle.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-gift"></i></div>
+        <h4 class="feature-title">Gift Ready</h4>
+        <p class="feature-desc">Complimentary luxury gift wrapping and a personalised note — perfect for every occasion.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     BRAND STORY
+══════════════════════════════════════════ -->
+<section id="about">
+  <div class="section-inner">
+    <div class="brand-inner">
+
+      <!-- Visual -->
+      <div class="brand-visual">
+        <!-- Replace with: <img src="Photos/about.jpg" alt="Our Story" class="brand-img-main"> -->
+        <div class="brand-img-placeholder">
+          <i class="fas fa-flask"></i>
+          <span>Our Atelier</span>
+        </div>
+        <div class="brand-accent-box">
+          <div class="brand-accent-num">12+</div>
+          <div class="brand-accent-lbl">Years of<br>Perfumery</div>
+        </div>
+      </div>
+
+      <!-- Content -->
+      <div class="brand-content">
+        <div class="section-tag">Our Story</div>
+        <h2 class="section-title">Born from a Passion for Rare Scents</h2>
+        <div class="divider"></div>
+        <p class="section-sub">
+          Perfumize began with a simple belief — that a truly great fragrance is not a luxury, it is a necessity.
+          Since 2012, we have curated the world's finest houses and rare ingredients, bringing them to you
+          with care, expertise, and an obsessive attention to authenticity.
+        </p>
+        <ul class="brand-list">
+          <li>Hand-selected fragrances from over 40 heritage and niche houses</li>
+          <li>Certified by official brand partners and import authorities</li>
+          <li>In-house experts who match you with your perfect scent</li>
+          <li>Sustainable packaging — because luxury should not cost the planet</li>
+        </ul>
+        <div style="margin-top:36px">
+          <a href="Php/products.php" class="btn-gold">
+            <i class="fas fa-spray-can-sparkles"></i> Explore All Fragrances
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     TESTIMONIALS
+══════════════════════════════════════════ -->
+<section id="testimonials" class="features-bg">
+  <div class="section-inner">
+
+    <div class="testimonials-header">
+      <div class="section-tag">Client Voices</div>
+      <h2 class="section-title">What Our Community Says</h2>
+      <div class="divider center"></div>
+      <p class="section-sub">
+        From first-time buyers to lifelong collectors — our customers speak for themselves.
+      </p>
+    </div>
+
+    <div class="testi-grid">
+
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">
+          I've been collecting fragrances for over a decade and Perfumize is the only place I trust completely.
+          Every bottle arrived perfectly sealed, exactly as described.
+        </p>
+        <div class="testi-author">
+          <div class="testi-avatar">JK</div>
+          <div>
+            <div class="testi-name">James K.</div>
+            <div class="testi-role">Fragrance Collector, London</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">
+          The gift wrapping was stunning and delivery was next day. My wife was completely blown away.
+          This is our go-to for every anniversary now.
+        </p>
+        <div class="testi-author">
+          <div class="testi-avatar">RM</div>
+          <div>
+            <div class="testi-name">Rania M.</div>
+            <div class="testi-role">Loyal Customer, Dubai</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">
+          Finally a place that stocks hard-to-find niche houses. The customer support team even helped me
+          choose between two similar scents — genuinely impressive service.
+        </p>
+        <div class="testi-author">
+          <div class="testi-avatar">SL</div>
+          <div>
+            <div class="testi-name">Sofia L.</div>
+            <div class="testi-role">Beauty Blogger, Milan</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     CTA — NEWSLETTER
+══════════════════════════════════════════ -->
+<section class="cta-section">
+  <div class="section-inner">
+    <div class="cta-inner">
+      <div class="section-tag" style="display:inline-block;">Members Only</div>
+      <h2 class="cta-title">Get <em>First Access</em> to New Arrivals</h2>
+      <p class="cta-desc">
+        Join 50,000+ fragrance lovers. Be the first to know about exclusive drops,
+        members-only discounts, and curated scent guides.
+      </p>
+      <form class="cta-form" onsubmit="handleNewsletterSubmit(event)">
+        <input
+          type="email"
+          class="cta-input"
+          placeholder="Your email address"
+          required
+          aria-label="Email address"
+        >
+        <button type="submit" class="cta-input-btn">Subscribe</button>
+      </form>
+      <p class="cta-note">No spam, ever. Unsubscribe in one click.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+<footer class="lp-footer">
+  <div class="footer-grid">
+
+    <!-- Brand -->
+    <div>
+      <div class="footer-brand-name">PERFUM<span>IZE</span></div>
+      <p class="footer-brand-desc">
+        Luxury fragrances, authentically sourced and delivered to your door since 2012.
+        Wear your story.
+      </p>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/p/DDcUGxjOrJi/?hl=en" class="social-btn" target="_blank" rel="noopener" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://web.facebook.com/Perfume/" class="social-btn" target="_blank" rel="noopener" aria-label="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://x.com/irisfragrances" class="social-btn" target="_blank" rel="noopener" aria-label="X / Twitter">
+          <i class="fa-solid fa-x"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Shop -->
+    <div>
+      <h4 class="footer-col-title">Shop</h4>
+      <ul class="footer-links">
+        <li><a href="Php/products.php">All Fragrances</a></li>
+        <li><a href="Php/products.php">Men's Collection</a></li>
+        <li><a href="Php/products.php">Women's Collection</a></li>
+        <li><a href="Php/products.php">Unisex</a></li>
+        <li><a href="Php/products.php">Gift Sets</a></li>
+      </ul>
+    </div>
+
+    <!-- Help -->
+    <div>
+      <h4 class="footer-col-title">Help</h4>
+      <ul class="footer-links">
+        <li><a href="#">Shipping Info</a></li>
+        <li><a href="#">Returns Policy</a></li>
+        <li><a href="#">Track Your Order</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Account -->
+    <div>
+      <h4 class="footer-col-title">Account</h4>
+      <ul class="footer-links">
+        <li><a href="Php/login.php">Login</a></li>
+        <li><a href="Php/Signup.php">Create Account</a></li>
+        <li><a href="Php/cart.php">My Cart</a></li>
+        <li><a href="#">Wishlist</a></li>
+        <li><a href="#">Loyalty Rewards</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p class="footer-copy">
+      &copy; 2024 Perfumize Inc. All rights reserved.
+    </p>
+    <div class="footer-bottom-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Cookie Settings</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Scroll to top -->
+<button id="lpScrollBtn" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+
+<!-- ══════════════════════════════════════════
+     SCRIPTS
+══════════════════════════════════════════ -->
+<script>
+  /* Sticky nav */
+  const nav = document.getElementById('lpNav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  /* Scroll-to-top button */
+  const scrollBtn = document.getElementById('lpScrollBtn');
+  window.addEventListener('scroll', () => {
+    scrollBtn.style.display = window.scrollY > 400 ? 'flex' : 'none';
+  });
+  scrollBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  /* Newsletter form */
+  function handleNewsletterSubmit(e) {
+    e.preventDefault();
+    const input = e.target.querySelector('.cta-input');
+    const btn   = e.target.querySelector('.cta-input-btn');
+    btn.textContent = '✓ Subscribed!';
+    btn.style.background = 'linear-gradient(135deg,#4caf7d,#388e5c)';
+    input.value = '';
+    setTimeout(() => {
+      btn.textContent = 'Subscribe';
+      btn.style.background = '';
+    }, 3000);
+  }
+
+  /* Scroll-reveal animation */
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.style.animation = 'fadeUp 0.7s ease both';
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll(
+    '.col-card, .feature-card, .testi-card, .brand-content, .brand-visual'
+  ).forEach(el => {
+    el.style.opacity = '0';
+    observer.observe(el);
+  });
+</script>
+
+</body>
+</html>

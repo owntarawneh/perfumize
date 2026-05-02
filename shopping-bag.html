@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfumize — Shopping Bag</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="Style/shopping-bag.css">
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav class="lp-nav" id="lpNav">
+  <a href="landing.html" class="nav-brand">PERFUM<span>IZE</span></a>
+  <ul class="nav-links">
+    <li><a href="landing.html#collections">Collections</a></li>
+    <li><a href="landing.html#about">Our Story</a></li>
+    <li><a href="collections.html">Shop</a></li>
+    <li><a href="shopping-bag.html" class="active">Bag <span id="navBadge" style="color:var(--gold)">(3)</span></a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="Php/login.php" class="btn-outline" style="padding:8px 20px;font-size:.73rem;">Login</a>
+    <a href="collections.html" class="btn-gold" style="padding:8px 20px;font-size:.73rem;">
+      <i class="fas fa-shopping-bag"></i> Shop
+    </a>
+  </div>
+</nav>
+
+
+<!-- ══ PAGE HERO ══ -->
+<div class="page-hero">
+  <div class="page-hero-tag">Your Selection</div>
+  <h1 class="page-hero-title">Shopping Bag</h1>
+  <p class="page-hero-sub">Review your chosen fragrances before checkout</p>
+  <div class="page-hero-divider"></div>
+</div>
+
+
+<!-- ══ CART LAYOUT ══ -->
+<div class="cart-wrapper">
+
+  <!-- ── Items Panel ── -->
+  <div class="cart-panel">
+    <div class="cart-panel-header">
+      <span class="cart-panel-title">Items in Your Bag</span>
+      <span class="cart-count" id="itemCount">3 items</span>
+    </div>
+
+    <!-- Item 1 -->
+    <div class="cart-item" data-id="1" data-unit="48">
+      <div class="cart-item-img-placeholder">
+        <i class="fas fa-spray-can-sparkles"></i>
+      </div>
+      <div class="cart-item-info">
+        <div class="cart-item-tag">Men's Prestige</div>
+        <div class="cart-item-name">Oud Noir Intense — 100ml</div>
+        <div class="cart-item-meta">Size: 100ml &nbsp;·&nbsp; Type: Eau de Parfum</div>
+      </div>
+      <div class="cart-item-controls">
+        <div class="cart-item-price" id="price-1">48 JD</div>
+        <div class="qty-stepper">
+          <button class="qty-btn" onclick="changeQty(1,-1)"><i class="fas fa-minus"></i></button>
+          <input class="qty-input" type="number" id="qty-1" value="1" min="1" onchange="updatePrice(1)">
+          <button class="qty-btn" onclick="changeQty(1,1)"><i class="fas fa-plus"></i></button>
+        </div>
+        <button class="cart-item-remove" onclick="removeItem(this)">
+          <i class="fas fa-trash-can"></i> Remove
+        </button>
+      </div>
+    </div>
+
+    <!-- Item 2 -->
+    <div class="cart-item" data-id="2" data-unit="62">
+      <div class="cart-item-img-placeholder">
+        <i class="fas fa-spray-can-sparkles"></i>
+      </div>
+      <div class="cart-item-info">
+        <div class="cart-item-tag">Women's Éclat</div>
+        <div class="cart-item-name">Rose Imperiale — 75ml</div>
+        <div class="cart-item-meta">Size: 75ml &nbsp;·&nbsp; Type: Eau de Parfum</div>
+      </div>
+      <div class="cart-item-controls">
+        <div class="cart-item-price" id="price-2">62 JD</div>
+        <div class="qty-stepper">
+          <button class="qty-btn" onclick="changeQty(2,-1)"><i class="fas fa-minus"></i></button>
+          <input class="qty-input" type="number" id="qty-2" value="1" min="1" onchange="updatePrice(2)">
+          <button class="qty-btn" onclick="changeQty(2,1)"><i class="fas fa-plus"></i></button>
+        </div>
+        <button class="cart-item-remove" onclick="removeItem(this)">
+          <i class="fas fa-trash-can"></i> Remove
+        </button>
+      </div>
+    </div>
+
+    <!-- Item 3 -->
+    <div class="cart-item" data-id="3" data-unit="35">
+      <div class="cart-item-img-placeholder">
+        <i class="fas fa-spray-can-sparkles"></i>
+      </div>
+      <div class="cart-item-info">
+        <div class="cart-item-tag">Unisex Avant-Garde</div>
+        <div class="cart-item-name">White Musk Elixir — 50ml</div>
+        <div class="cart-item-meta">Size: 50ml &nbsp;·&nbsp; Type: Eau de Toilette</div>
+      </div>
+      <div class="cart-item-controls">
+        <div class="cart-item-price" id="price-3">35 JD</div>
+        <div class="qty-stepper">
+          <button class="qty-btn" onclick="changeQty(3,-1)"><i class="fas fa-minus"></i></button>
+          <input class="qty-input" type="number" id="qty-3" value="1" min="1" onchange="updatePrice(3)">
+          <button class="qty-btn" onclick="changeQty(3,1)"><i class="fas fa-plus"></i></button>
+        </div>
+        <button class="cart-item-remove" onclick="removeItem(this)">
+          <i class="fas fa-trash-can"></i> Remove
+        </button>
+      </div>
+    </div>
+
+    <!-- Empty state (hidden by default) -->
+    <div class="cart-empty" id="cartEmpty" style="display:none;">
+      <div class="cart-empty-icon"><i class="fas fa-bag-shopping"></i></div>
+      <div class="cart-empty-title">Your bag is empty</div>
+      <div class="cart-empty-sub">Discover our collections and find your signature scent.</div>
+      <a href="collections.html" class="btn-gold">
+        <i class="fas fa-arrow-left"></i> Explore Collections
+      </a>
+    </div>
+  </div>
+
+
+  <!-- ── Order Summary ── -->
+  <aside class="summary-panel">
+    <div class="summary-title">Order Summary</div>
+
+    <div class="summary-row">
+      <span class="summary-label">Subtotal</span>
+      <span class="summary-value" id="summarySubtotal">145 JD</span>
+    </div>
+    <div class="summary-row">
+      <span class="summary-label">Shipping</span>
+      <span class="summary-value summary-free">Free</span>
+    </div>
+    <div class="summary-row">
+      <span class="summary-label">Tax (16%)</span>
+      <span class="summary-value" id="summaryTax">23.20 JD</span>
+    </div>
+
+    <div class="summary-divider"></div>
+
+    <div class="summary-total-row">
+      <span class="summary-total-label">Total</span>
+      <span class="summary-total-value" id="summaryTotal">168.20 JD</span>
+    </div>
+
+    <!-- Promo code -->
+    <form class="promo-wrap" onsubmit="applyPromo(event)">
+      <input class="promo-input" type="text" placeholder="Promo code" id="promoInput">
+      <button type="submit" class="promo-btn">Apply</button>
+    </form>
+
+    <button class="checkout-btn" onclick="checkout()">
+      <i class="fas fa-lock"></i> Secure Checkout
+    </button>
+
+    <a href="collections.html" class="continue-btn">
+      <i class="fas fa-arrow-left"></i> Continue Shopping
+    </a>
+
+    <!-- Trust badges -->
+    <div class="trust-badges">
+      <div class="trust-badge">
+        <i class="fas fa-shield-halved"></i>
+        <span>Secure<br>Payment</span>
+      </div>
+      <div class="trust-badge">
+        <i class="fas fa-truck-fast"></i>
+        <span>Free<br>Shipping</span>
+      </div>
+      <div class="trust-badge">
+        <i class="fas fa-rotate-left"></i>
+        <span>30-Day<br>Returns</span>
+      </div>
+    </div>
+  </aside>
+
+</div><!-- /cart-wrapper -->
+
+<button id="sbScrollBtn" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+<script>
+  /* Sticky nav */
+  const nav = document.getElementById('lpNav');
+  window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 60));
+
+  /* Scroll-to-top */
+  const scrollBtn = document.getElementById('sbScrollBtn');
+  window.addEventListener('scroll', () => { scrollBtn.style.display = window.scrollY > 300 ? 'flex' : 'none'; });
+  scrollBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  /* Get all item units */
+  function getUnits() {
+    const items = document.querySelectorAll('.cart-item:not([style*="display:none"])');
+    const units = {};
+    items.forEach(item => { units[item.dataset.id] = parseFloat(item.dataset.unit); });
+    return units;
+  }
+
+  /* Change qty via +/- buttons */
+  function changeQty(id, delta) {
+    const input = document.getElementById('qty-' + id);
+    if (!input) return;
+    const newVal = Math.max(1, parseInt(input.value || 1) + delta);
+    input.value = newVal;
+    updatePrice(id);
+  }
+
+  /* Update individual item price and recalc totals */
+  function updatePrice(id) {
+    const input  = document.getElementById('qty-' + id);
+    const priceEl = document.getElementById('price-' + id);
+    if (!input || !priceEl) return;
+    const item   = document.querySelector(`.cart-item[data-id="${id}"]`);
+    const unit   = parseFloat(item.dataset.unit);
+    const qty    = Math.max(1, parseInt(input.value) || 1);
+    input.value  = qty;
+    priceEl.textContent = (unit * qty).toFixed(0) + ' JD';
+    recalcTotals();
+  }
+
+  /* Recalculate summary totals */
+  function recalcTotals() {
+    const items = document.querySelectorAll('.cart-item');
+    let sub = 0;
+    items.forEach(item => {
+      if (item.style.display === 'none') return;
+      const id  = item.dataset.id;
+      const unit = parseFloat(item.dataset.unit);
+      const qty  = parseInt(document.getElementById('qty-' + id)?.value || 1);
+      sub += unit * qty;
+    });
+    const tax   = sub * 0.16;
+    const total = sub + tax;
+    document.getElementById('summarySubtotal').textContent = sub.toFixed(0) + ' JD';
+    document.getElementById('summaryTax').textContent      = tax.toFixed(2) + ' JD';
+    document.getElementById('summaryTotal').textContent    = total.toFixed(2) + ' JD';
+    updateCount();
+  }
+
+  /* Update item count */
+  function updateCount() {
+    const visible = document.querySelectorAll('.cart-item:not([style*="display"])').length;
+    const countEl = document.getElementById('itemCount');
+    const badgeEl = document.getElementById('navBadge');
+    countEl.textContent = visible + (visible === 1 ? ' item' : ' items');
+    badgeEl.textContent = '(' + visible + ')';
+    if (visible === 0) {
+      document.getElementById('cartEmpty').style.display = 'block';
+    }
+  }
+
+  /* Remove item */
+  function removeItem(btn) {
+    const item = btn.closest('.cart-item');
+    item.style.opacity = '0';
+    item.style.transition = 'opacity 0.3s ease, max-height 0.4s ease 0.3s, padding 0.4s ease 0.3s';
+    item.style.maxHeight  = item.offsetHeight + 'px';
+    setTimeout(() => {
+      item.style.maxHeight = '0';
+      item.style.padding   = '0';
+      item.style.overflow  = 'hidden';
+    }, 10);
+    setTimeout(() => {
+      item.style.display = 'none';
+      recalcTotals();
+    }, 420);
+  }
+
+  /* Promo code */
+  function applyPromo(e) {
+    e.preventDefault();
+    const code = document.getElementById('promoInput').value.trim().toUpperCase();
+    if (code === 'PERFUMIZE10') {
+      alert('Promo applied! 10% discount added.');
+    } else {
+      alert('Invalid promo code. Try PERFUMIZE10');
+    }
+  }
+
+  /* Checkout */
+  function checkout() {
+    alert('Proceeding to secure checkout...\n(Connect this to your payment gateway)');
+  }
+</script>
+</body>
+</html>

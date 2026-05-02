@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfumize — Collections</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="Style/collections.css">
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav class="lp-nav" id="lpNav">
+  <a href="landing.html" class="nav-brand">PERFUM<span>IZE</span></a>
+  <ul class="nav-links">
+    <li><a href="landing.html#collections">Home</a></li>
+    <li><a href="collections.html" class="active">Collections</a></li>
+    <li><a href="landing.html#about">Our Story</a></li>
+    <li><a href="shopping-bag.html">
+      <i class="fas fa-bag-shopping"></i> Bag
+    </a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="Php/login.php" class="btn-outline" style="padding:8px 20px;font-size:.73rem;">Login</a>
+    <a href="shopping-bag.html" class="btn-gold" style="padding:8px 20px;font-size:.73rem;">
+      <i class="fas fa-bag-shopping"></i> My Bag
+    </a>
+  </div>
+</nav>
+
+
+<!-- ══ COLLECTION HERO ══ -->
+<section class="col-hero">
+  <div class="col-hero-bg"></div>
+  <div class="col-hero-inner">
+
+    <div class="col-hero-content">
+      <div class="col-hero-tag">All Fragrances</div>
+      <h1 class="col-hero-title">
+        Discover Your<br><em>Perfect Scent</em>
+      </h1>
+      <p class="col-hero-desc">
+        Over 200 handpicked fragrances from the world's most coveted houses —
+        each one verified, authentic, and ready to become part of your story.
+      </p>
+      <div class="col-hero-stats">
+        <div>
+          <div class="col-hero-stat-num">200+</div>
+          <div class="col-hero-stat-lbl">Fragrances</div>
+        </div>
+        <div>
+          <div class="col-hero-stat-num">40+</div>
+          <div class="col-hero-stat-lbl">Brands</div>
+        </div>
+        <div>
+          <div class="col-hero-stat-num">3</div>
+          <div class="col-hero-stat-lbl">Collections</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mini visual cards -->
+    <div class="col-hero-visual">
+      <div class="col-hero-card">
+        <i class="fas fa-spray-can-sparkles"></i>
+        <div class="col-hero-card-name">Oud Noir Intense</div>
+        <div class="col-hero-card-price">48 JD</div>
+      </div>
+      <div class="col-hero-card">
+        <i class="fas fa-spray-can-sparkles"></i>
+        <div class="col-hero-card-name">Rose Imperiale</div>
+        <div class="col-hero-card-price">62 JD</div>
+      </div>
+      <div class="col-hero-card">
+        <i class="fas fa-spray-can-sparkles"></i>
+        <div class="col-hero-card-name">White Musk Elixir</div>
+        <div class="col-hero-card-price">35 JD</div>
+      </div>
+      <div class="col-hero-card">
+        <i class="fas fa-spray-can-sparkles"></i>
+        <div class="col-hero-card-name">Amber Royale</div>
+        <div class="col-hero-card-price">55 JD</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══ FILTER BAR ══ -->
+<div class="filter-bar">
+  <div class="filter-tabs">
+    <button class="filter-tab active" data-filter="all">All</button>
+    <button class="filter-tab" data-filter="men">Men</button>
+    <button class="filter-tab" data-filter="women">Women</button>
+    <button class="filter-tab" data-filter="unisex">Unisex</button>
+  </div>
+  <div class="filter-right">
+    <span class="filter-count" id="filterCount">Showing 12 products</span>
+    <select class="sort-select" id="sortSelect" onchange="sortProducts()">
+      <option value="default">Sort: Featured</option>
+      <option value="price-asc">Price: Low to High</option>
+      <option value="price-desc">Price: High to Low</option>
+      <option value="name">Name: A–Z</option>
+    </select>
+  </div>
+</div>
+
+
+<!-- ══ PRODUCTS GRID ══ -->
+<div class="products-section">
+  <div class="products-grid" id="productsGrid">
+
+    <!-- Product 1 -->
+    <div class="product-card" data-category="men" data-price="48" data-name="Oud Noir Intense">
+      <div class="product-card-img-placeholder" style="position:relative;">
+        <i class="fas fa-spray-can-sparkles"></i>
+        <span>Oud Noir Intense</span>
+        <span class="product-badge">Bestseller</span>
+        <button class="product-wishlist"><i class="far fa-heart"></i></button>
+      </div>
+      <div class="product-card-body">
+        <div class="product-card-tag">Men's Prestige</div>
+        <div class="product-card-name">Oud Noir Intense</div>
+        <div class="product-card-price">48 JD</div>
+        <form class="product-card-form" onsubmit="addToCart(event, 'Oud Noir Intense', 48)">
+          <input class="product-qty-input" type="number" placeholder="Qty" min="1" value="1" required>
+          <button type="submit" class="product-add-btn">
+            <i class="fas fa-bag-shopping"></i> Add to Bag
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card" data-category="women" data-price="62" data-name="Rose Imperiale">
+      <div class="product-card-img-placeholder" style="position:relative;">
+        <i class="fas fa-spray-can-sparkles"></i>
+        <span>Rose Imperiale</span>
+        <span class="product-badge new">New</span>
+        <button class="product-wishlist"><i class="far fa-heart"></i></button>
+      </div>
+      <div class="product-card-body">
+        <div class="product-card-tag">Women's Éclat</div>
+        <div class="product-card-name">Rose Imperiale</div>
+        <div class="product-card-price">62 JD</div>
+        <form class="product-card-form" onsubmit="addToCart(event, 'Rose Imperiale', 62)">
+          <input class="product-qty-input" type="number" placeholder="Qty" min="1" value="1" required>
+          <button type="submit" class="product-add-btn">
+            <i class="fas fa-bag-shopping"></i> Add to Bag
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card" data-category="unisex" data-price="35" data-name="White Musk Elixir">
+      <div class="product-card-img-placeholder" style="position:relative;">
+        <i class="fas fa-spray-can-sparkles"></i>
+        <span>White Musk Elixir</span>
+        <button class="product-wishlist"><i class="far fa-heart"></i></button>
+      </div>
+      <div class="product-card-body">
+        <div class="product-card-tag">Unisex Avant-Garde</div>
+        <div class="product-card-name">White Musk Elixir</div>
+        <div class="product-card-price">35 JD</div>
+        <form class="product-card-form" onsubmit="addToCart(event, 'White Musk Elixir', 35)">
+          <input class="product-qty-input" type="number" placeholder="Qty" min="1" value="1" required>
+          <button type="submit" class="product-add-btn">
+            <i class="fas fa-bag-shopping"></i> Add to Bag
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card" data-category="men" data-price="55" data-name="Amber Royale">
+      <div class="product-card-img-placeholder" style="position:relative;">
+        <i class="fas fa-spray-can-sparkles"></i>
+        <span>Amber Royale</span>
+        <button class="product-wishlist"><i class="far fa-heart"></i></button>
+      </div>
+      <div class="product-card-body">
+        <div class="product-card-tag">Men's Prestige</div>
+        <div class="product-card-name">Amber Royale</div>
+        <div class="product-card-price">55 JD</div>
+        <form class="product-card-form" onsubmit="addToCart(event, 'Amber Royale', 55)">
+          <input class="product-qty-input" type="number" placeholder="Qty" min="1" value="1" required>
+          <button type="submit" class="product-add-btn">
+            <i class="fas fa-bag-shopping"></i> Add to Bag
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="product-card" data-category="women" data-price="78" data-name="Velvet Iris">
+      <div class="product-card-img-placeholder" style="position:relative;">
+        <i class="fas fa-spray-can-sparkles"></i>
+        <span>Velvet Iris</span>
+        <span class="product-badge">Bestseller</span>
+        <button class="product-wishlist"><i class="far fa-heart"></i></button>
+      </div>
+      <div class="product-card-body">
+        <div class="product-card-tag">Women's Éclat</div>
+        <div class="product-card-name">Velvet Iris</div>
+        <div class="product-card-price">78 JD</div>
+        <form class="product-card-form" onsubmit="addToCart(event, 'Velvet Iris', 78)">
+          <input class="product-qty-input" type="number" placeholder="Qty" min="1" value="1" required>
+          <button type="submit" class="product-add-btn">
+            <i class="fas fa-bag-shopping"></i> Add to Bag
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="product-card" data-category="unisex" data-price="42" data-name="Cedar & Smoke">
+      <div class="product-card-img-placeholder" style="position:relative;">
+        <i class="fas fa-spray-can-sparkles"></i>
+        <span>Cedar & Smoke</span>
+        <span class="product-badge new">New</span>
+        <button class="product-wishlist"><i class="far fa-heart"></i></button>
+      </div>
+      <div class="product-card-body">
+        <div class="product-card-tag">Unisex Avant-Garde</div>
+        <div class="product-card-name">Cedar & Smoke</div>
+        <div class="product-card-price">42 JD</div>
+        <form class="product-card-form" onsubmit="addToCart(event, 'Cedar & Smoke', 42)">
+          <input class="product-qty-input" type="number" placeholder="Qty" min="1" value="1" required>
+          <button type="submit" class="product-add-btn">
+            <i class="fas fa-bag-shopping"></i> Add to Bag
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Product 7 -->
+    <div class="product-card" data-category="men" data-price="90" data-name="Black Saffron">
+      <div class="product-card-img-placeholder" style="position:relative;">
+        <i class="fas fa-spray-can-sparkles"></i>
+        <span>Black Saffron</span>
+        <button class="product-wishlist"><i class="far fa-heart"></i></button>
+      </div>
+      <div class="product-card-body">
+        <div class="product-card-tag">Men's Prestige</div>
+        <div class="product-card-name">Black Saffron</div>
+        <div class="product-card-price">90 JD</div>
+        <form class="product-card-form" onsubmit="addToCart(event, 'Black Saffron', 90)">
+          <input class="product-qty-input" type="number" placeholder="Qty" min="1" value="1" required>
+          <button type="submit" class="product-add-btn">
+            <i class="fas fa-bag-shopping"></i> Add to Bag
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Product 8 -->
+    <div class="product-card" data-category="women" data-price="52" data-name="Fleur de Minuit">
+      <div class="product-card-img-placeholder" style="position:relative;">
+        <i class="fas fa-spray-can-sparkles"></i>
+        <span>Fleur de Minuit</span>
+        <button class="product-wishlist"><i class="far fa-heart"></i></button>
+      </div>
+      <div class="product-card-body">
+        <div class="product-card-tag">Women's Éclat</div>
+        <div class="product-card-name">Fleur de Minuit</div>
+        <div class="product-card-price">52 JD</div>
+        <form class="product-card-form" onsubmit="addToCart(event, 'Fleur de Minuit', 52)">
+          <input class="product-qty-input" type="number" placeholder="Qty" min="1" value="1" required>
+          <button type="submit" class="product-add-btn">
+            <i class="fas fa-bag-shopping"></i> Add to Bag
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Product 9 -->
+    <div class="product-card" data-category="unisex" data-price="68" data-name="Aqua Lumière">
+      <div class="product-card-img-placeholder" style="position:relative;">
+        <i class="fas fa-spray-can-sparkles"></i>
+        <span>Aqua Lumière</span>
+        <span class="product-badge new">New</span>
+        <button class="product-wishlist"><i class="far fa-heart"></i></button>
+      </div>
+      <div class="product-card-body">
+        <div class="product-card-tag">Unisex Avant-Garde</div>
+        <div class="product-card-name">Aqua Lumière</div>
+        <div class="product-card-price">68 JD</div>
+        <form class="product-card-form" onsubmit="addToCart(event, 'Aqua Lumière', 68)">
+          <input class="product-qty-input" type="number" placeholder="Qty" min="1" value="1" required>
+          <button type="submit" class="product-add-btn">
+            <i class="fas fa-bag-shopping"></i> Add to Bag
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Product 10 -->
+    <div class="product-card" data-category="men" data-price="44" data-name="Dark Vetiver">
+      <div class="product-card-img-placeholder" style="position:relative;">
+        <i class="fas fa-spray-can-sparkles"></i>
+        <span>Dark Vetiver</span>
+        <button class="product-wishlist"><i class="far fa-heart"></i></button>
+      </div>
+      <div class="product-card-body">
+        <div class="product-card-tag">Men's Prestige</div>
+        <div class="product-card-name">Dark Vetiver</div>
+        <div class="product-card-price">44 JD</div>
+        <form class="product-card-form" onsubmit="addToCart(event, 'Dark Vetiver', 44)">
+          <input class="product-qty-input" type="number" placeholder="Qty" min="1" value="1" required>
+          <button type="submit" class="product-add-btn">
+            <i class="fas fa-bag-shopping"></i> Add to Bag
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Product 11 -->
+    <div class="product-card" data-category="women" data-price="85" data-name="Santal Douceur">
+      <div class="product-card-img-placeholder" style="position:relative;">
+        <i class="fas fa-spray-can-sparkles"></i>
+        <span>Santal Douceur</span>
+        <span class="product-badge">Bestseller</span>
+        <button class="product-wishlist"><i class="far fa-heart"></i></button>
+      </div>
+      <div class="product-card-body">
+        <div class="product-card-tag">Women's Éclat</div>
+        <div class="product-card-name">Santal Douceur</div>
+        <div class="product-card-price">85 JD</div>
+        <form class="product-card-form" onsubmit="addToCart(event, 'Santal Douceur', 85)">
+          <input class="product-qty-input" type="number" placeholder="Qty" min="1" value="1" required>
+          <button type="submit" class="product-add-btn">
+            <i class="fas fa-bag-shopping"></i> Add to Bag
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Product 12 -->
+    <div class="product-card" data-category="unisex" data-price="38" data-name="Grey Cashmere">
+      <div class="product-card-img-placeholder" style="position:relative;">
+        <i class="fas fa-spray-can-sparkles"></i>
+        <span>Grey Cashmere</span>
+        <button class="product-wishlist"><i class="far fa-heart"></i></button>
+      </div>
+      <div class="product-card-body">
+        <div class="product-card-tag">Unisex Avant-Garde</div>
+        <div class="product-card-name">Grey Cashmere</div>
+        <div class="product-card-price">38 JD</div>
+        <form class="product-card-form" onsubmit="addToCart(event, 'Grey Cashmere', 38)">
+          <input class="product-qty-input" type="number" placeholder="Qty" min="1" value="1" required>
+          <button type="submit" class="product-add-btn">
+            <i class="fas fa-bag-shopping"></i> Add to Bag
+          </button>
+        </form>
+      </div>
+    </div>
+
+  </div><!-- /products-grid -->
+
+  <div class="load-more-wrap">
+    <button class="btn-outline" onclick="loadMore()">
+      Load More <i class="fas fa-arrow-down"></i>
+    </button>
+  </div>
+</div><!-- /products-section -->
+
+<button id="colScrollBtn" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+<script>
+  /* Sticky nav */
+  const nav = document.getElementById('lpNav');
+  window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 60));
+
+  /* Scroll-to-top */
+  const scrollBtn = document.getElementById('colScrollBtn');
+  window.addEventListener('scroll', () => { scrollBtn.style.display = window.scrollY > 300 ? 'flex' : 'none'; });
+  scrollBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  /* Filter tabs */
+  document.querySelectorAll('.filter-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      filterProducts(tab.dataset.filter);
+    });
+  });
+
+  function filterProducts(cat) {
+    const cards = document.querySelectorAll('.product-card');
+    let visible = 0;
+    cards.forEach(card => {
+      const show = cat === 'all' || card.dataset.category === cat;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    document.getElementById('filterCount').textContent = 'Showing ' + visible + ' products';
+  }
+
+  /* Sort */
+  function sortProducts() {
+    const val   = document.getElementById('sortSelect').value;
+    const grid  = document.getElementById('productsGrid');
+    const cards = Array.from(grid.querySelectorAll('.product-card'));
+    cards.sort((a, b) => {
+      if (val === 'price-asc')  return parseFloat(a.dataset.price) - parseFloat(b.dataset.price);
+      if (val === 'price-desc') return parseFloat(b.dataset.price) - parseFloat(a.dataset.price);
+      if (val === 'name')       return a.dataset.name.localeCompare(b.dataset.name);
+      return 0;
+    });
+    cards.forEach(c => grid.appendChild(c));
+  }
+
+  /* Wishlist toggle */
+  document.querySelectorAll('.product-wishlist').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const icon = btn.querySelector('i');
+      icon.classList.toggle('far');
+      icon.classList.toggle('fas');
+      btn.style.color = icon.classList.contains('fas') ? 'var(--danger, #e05c6a)' : '';
+    });
+  });
+
+  /* Add to cart feedback */
+  function addToCart(e, name, price) {
+    e.preventDefault();
+    const btn = e.target.querySelector('.product-add-btn');
+    const orig = btn.innerHTML;
+    btn.innerHTML = '<i class="fas fa-check"></i> Added!';
+    btn.style.background = 'linear-gradient(135deg,#5cb85c,#3d8b3d)';
+    setTimeout(() => {
+      btn.innerHTML = orig;
+      btn.style.background = '';
+    }, 1800);
+  }
+
+  /* Load more placeholder */
+  function loadMore() {
+    alert('All products are displayed.\n(Connect this button to your PHP backend to paginate results.)');
+  }
+
+  /* Scroll-reveal */
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.style.animation = 'none';
+        e.target.style.opacity  = '1';
+        e.target.style.transform = 'translateY(0)';
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.product-card').forEach((el, i) => {
+    el.style.opacity  = '0';
+    el.style.transform = 'translateY(28px)';
+    el.style.transition = `opacity 0.5s ease ${i * 0.06}s, transform 0.5s ease ${i * 0.06}s`;
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>

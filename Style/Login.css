@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+  background: linear-gradient(160deg, #0d0b1e 0%, #1a0a2e 55%, #0d0b1e 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Ambient glow blob */
+body::before {
+  content: '';
+  position: fixed;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(ellipse, rgba(201, 168, 76, 0.07) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ── Login / Signup card ── */
+.login-form {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(32px);
+  -webkit-backdrop-filter: blur(32px);
+  border: 1px solid rgba(201, 168, 76, 0.2);
+  width: 420px;
+  max-width: 92vw;
+  padding: 52px 40px 40px;
+  border-radius: 26px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55), 0 0 60px rgba(201, 168, 76, 0.05);
+  margin-bottom: 0;
+}
+
+/* Brand heading above form */
+.login-form::before {
+  content: 'PERFUMIZE';
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #C9A84C;
+  text-align: center;
+  letter-spacing: 5px;
+  margin-bottom: 6px;
+}
+
+/* Thin gold divider below brand */
+.login-form::after {
+  content: '';
+  display: block;
+  width: 42px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #C9A84C, transparent);
+  margin: 0 auto 32px;
+}
+
+.login-form div {
+  margin-top: 0;
+}
+
+.login-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form label {
+  margin-bottom: 6px;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+  padding: 13px 16px;
+  margin-bottom: 22px;
+  border: 1px solid rgba(201, 168, 76, 0.2);
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  font-size: 14px;
+  font-family: 'Poppins', sans-serif;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.login-form input[type="text"]:focus,
+.login-form input[type="password"]:focus {
+  border-color: rgba(201, 168, 76, 0.55);
+  box-shadow: 0 0 0 4px rgba(201, 168, 76, 0.08);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.login-form input[type="text"]::placeholder,
+.login-form input[type="password"]::placeholder {
+  color: rgba(255, 255, 255, 0.22);
+}
+
+.login-form input[type="checkbox"] {
+  margin-bottom: 12px;
+  accent-color: #C9A84C;
+}
+
+/* Submit button */
+.login-form input[type="submit"],
+.login-form .submit {
+  padding: 14px;
+  background: linear-gradient(135deg, #C9A84C 0%, #b8933e 100%);
+  color: #0d0b1e;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 12.5px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 13px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 4px;
+  width: 100%;
+}
+
+.login-form input[type="submit"]:hover,
+.login-form .submit:hover {
+  background: linear-gradient(135deg, #b8933e 0%, #9a7428 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(201, 168, 76, 0.3);
+}
+
+/* Sign-up / login link */
+.login-form .signup-link,
+.login-form .Login-link {
+  text-align: center;
+  margin-top: 22px;
+  font-size: 12.5px;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.login-form .signup-link a,
+.login-form .Login-link a {
+  color: #C9A84C;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.login-form .signup-link a:hover,
+.login-form .Login-link a:hover {
+  color: #fff;
+}
+
+@media (max-width: 480px) {
+  .login-form {
+    padding: 40px 24px 32px;
+  }
+}

@@ -1,0 +1,176 @@
+body {
+  background: linear-gradient(160deg, #0d0b1e 0%, #1a0a2e 50%, #0d0b1e 100%) !important;
+  min-height: 100vh;
+}
+
+/* ── Carousel ── */
+div.carousel-inner {
+  width: 100%;
+  height: 370px;
+  overflow: hidden;
+}
+
+.carousel-inner .carousel-item img {
+  height: 370px;
+  width: 100%;
+  object-fit: cover;
+  filter: brightness(0.78);
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 48px;
+  height: 48px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  background: rgba(201, 168, 76, 0.15);
+  border: 1px solid rgba(201, 168, 76, 0.3);
+  backdrop-filter: blur(8px);
+  margin: 0 12px;
+  opacity: 1;
+  transition: background 0.3s ease;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+  background: rgba(201, 168, 76, 0.35);
+}
+
+/* ── Home Grid ── */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 28px 20px 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.grid-item {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  cursor: pointer;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(201, 168, 76, 0.1);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grid-item:hover {
+  border-color: rgba(201, 168, 76, 0.35);
+  box-shadow: 0 16px 60px rgba(201, 168, 76, 0.12);
+}
+
+.grid-item::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.65) 0%, rgba(0,0,0,0.1) 55%, transparent 100%);
+  z-index: 1;
+  transition: opacity 0.3s ease;
+}
+
+.grid-item:hover::before {
+  opacity: 0.85;
+}
+
+.grid-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.grid-item:hover img {
+  transform: scale(1.06);
+}
+
+/* Button wrappers — position them at the bottom centre */
+.grid-item .buttons {
+  position: absolute;
+  bottom: 28px;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+}
+
+.grid-item .buttons .p1,
+.grid-item .buttons .p2 {
+  position: static;
+  margin: 0;
+  background: transparent;
+}
+
+.grid-item .buttons a {
+  text-decoration: none;
+  padding: 11px 32px;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #0d0b1e;
+  background: linear-gradient(135deg, #C9A84C, #b8933e);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(201, 168, 76, 0.3);
+}
+
+.grid-item .buttons a:hover {
+  background: transparent;
+  color: #C9A84C;
+  border-color: #C9A84C;
+  box-shadow: 0 4px 20px rgba(201, 168, 76, 0.2);
+}
+
+.p1, .p2 {
+  background-color: transparent;
+}
+
+/* ── Scroll-to-top ── */
+#scrollToTopBtn {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  width: 46px;
+  height: 46px;
+  font-size: 16px;
+  border: 1px solid rgba(201, 168, 76, 0.4);
+  border-radius: 50%;
+  background: rgba(13, 11, 30, 0.9);
+  color: #C9A84C;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#scrollToTopBtn:hover {
+  background: #C9A84C;
+  color: #0d0b1e;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(201, 168, 76, 0.3);
+}
+
+@media (max-width: 768px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .grid-item {
+    aspect-ratio: 3 / 2;
+  }
+
+  div.carousel-inner,
+  .carousel-inner .carousel-item img {
+    height: 220px;
+  }
+}
